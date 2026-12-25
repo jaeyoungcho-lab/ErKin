@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use ErKin, please cite it as below."
 title: "ErKin: Energy-resolved Kinetic Simulator"
 version: 1.0.0
-date-released: 2026-12-24
+date-released: 2026-12-25
 license: MIT
 type: software
 authors:
@@ -16,3 +16,5 @@ keywords:
   - combustion
   - RRKM
   - hydrogen oxidation
+repository-code: "https://github.com/jycho1217/ErKin"
+doi: 10.5281/zenodo.25641484
