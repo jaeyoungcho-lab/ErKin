@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "erkin"
+version = "1.0.0"
+authors = [{name = "Jaeyoung Cho"}]
+readme = "README.md"
+license = {text = "MIT"}
+description = "Energy-resolved chemical kinetics: a 0-D reactor with a one-dimensional master equation for every resolved species"
+requires-python = ">=3.9"
+dependencies = ["numpy", "scipy", "pyyaml", "matplotlib", "threadpoolctl"]
+
+[project.optional-dependencies]
+notebook = ["jupyter"]
+
+[tool.setuptools]
+packages = ["erkin"]

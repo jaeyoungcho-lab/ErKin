@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use ErKin, please cite it as below."
+title: "ErKin: Energy-resolved Kinetic Simulator"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+type: software
+authors:
+  - family-names: Cho
+    given-names: Jaeyoung
+    orcid: "https://orcid.org/0000-0002-5346-6328"
+    affiliation: "Aerospace and Mechanical Engineering, The University of Texas at El Paso"
+keywords:
+  - master equation
+  - non-Boltzmann kinetics
+  - combustion
+  - RRKM
+  - hydrogen oxidation
